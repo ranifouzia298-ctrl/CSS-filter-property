@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+#img {
+    margin-left: 400px;
+}
+
+span {
+    margin: 0px 0px 0px 400px;
+    font-size: larger;
+    font-weight: 700;
+
+}
+
+.img-0 {
+    filter: none;
+}
+
+.img-1 {
+    filter: blur(5px);
+}
+
+.img-2 {
+    filter: brightness(200%);
+}
+
+.img-3 {
+    filter: contrast(200%);
+}
+
+.img-4 {
+    filter: drop-shadow(8px 8px 10px gray);
+}
+
+.img-5 {
+    filter: grayscale(100%);
+}
+
+.img-6 {
+    filter: hue-rotate(90deg);
+}
+
+.img-7 {
+    filter: invert(100%);
+}
+
+.img-8 {
+    filter: opacity(30%);
+}
+
+.img-9 {
+    filter: saturate(8);
+}
+
+.img-10 {
+    filter: sepia(100%);
+}
+
+.img-11 {
+    filter: contrast(200%) brightness(150%);
+}
