@@ -39,7 +39,7 @@ The filters used in this project are:
 
 . How to style a webpage creatively using CSS.
 
-🌟 Future Improvements
+🌟 Future Improvements:
 
 . Add hover effects to each image.
 
@@ -49,7 +49,9 @@ The filters used in this project are:
 
 📸 Project Preview
 
-(You can add a screenshot of your webpage here after uploading images to GitHub.)
+## 🔗 Live Demo 
+   Check out the live version of my CSS Filter property here:  
+👉 [CSS Filter property ](https://ranifouzia298-ctrl.github.io/CSS-filter-property/)
 
 👩‍💻 Author
 
