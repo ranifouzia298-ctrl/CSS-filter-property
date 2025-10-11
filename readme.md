@@ -31,3 +31,27 @@ The filters used in this project are:
 2. Open the index.html file in your browser.
 
 3. You will see multiple images with different CSS filter effects applied.
+🧠 What I Learned
+
+. How to use the CSS filter property.
+
+. How each filter value affects an image.
+
+. How to style a webpage creatively using CSS.
+
+🌟 Future Improvements
+
+. Add hover effects to each image.
+
+. Create a filter intensity slider using JavaScript.
+
+. Make the page more interactive and responsive.
+
+📸 Project Preview
+
+(You can add a screenshot of your webpage here after uploading images to GitHub.)
+
+👩‍💻 Author
+
+Fouzia Rani
+Beginner Front-End Developer 💖
